@@ -1,0 +1,8 @@
+# Unity
+TankBattle-Unity/
+*.unitypackage
+Library/
+Temp/
+Logs/
+Obj/
+Builds/
